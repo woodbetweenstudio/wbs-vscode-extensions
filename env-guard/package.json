@@ -1,0 +1,132 @@
+{
+  "name": "wbs-env-guard",
+  "displayName": ".env Compare & Validator (Env Guard)",
+  "description": "Find missing, extra, empty and duplicate keys by comparing .env with .env.example. Validate, sort and mask values. Nothing leaves your machine. All core features are free.",
+  "version": "1.0.5",
+  "publisher": "woodbetweenstudio",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Other"
+  ],
+  "keywords": [
+    "env",
+    ".env",
+    "dotenv",
+    "environment",
+    "environment variables",
+    ".env.example",
+    ".env.sample",
+    "missing keys",
+    "duplicate keys",
+    "extra keys",
+    "validate env",
+    "compare env",
+    "sort keys",
+    "env gitignore",
+    "secrets",
+    "mask values",
+    "env.development",
+    "env.production",
+    "env template",
+    "env lint",
+    "dotenv compare",
+    "env validator",
+    "env compare",
+    "environment file",
+    "env example",
+    "empty keys",
+    "dotenv validator",
+    "missing env variables",
+    "env checker",
+    "env file"
+  ],
+  "homepage": "https://woodbetweenstudio.gumroad.com",
+  "bugs": {
+    "url": "mailto:woodbetweenstudio+plugins@mail.grokbot.com"
+  },
+  "activationEvents": [
+    "workspaceContains:.env",
+    "workspaceContains:.env.example",
+    "onLanguage:dotenv"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "envGuard.compareExample",
+        "title": "Env Guard: Compare with .env.example"
+      },
+      {
+        "command": "envGuard.validate",
+        "title": "Env Guard: Validate Current File"
+      },
+      {
+        "command": "envGuard.sortKeys",
+        "title": "Env Guard: Sort Keys"
+      },
+      {
+        "command": "envGuard.toggleMask",
+        "title": "Env Guard: Toggle Value Masking"
+      },
+      {
+        "command": "envGuard.checkGitignore",
+        "title": "Env Guard: Check .gitignore for .env"
+      },
+      {
+        "command": "envGuard.matrixReport",
+        "title": "Env Guard: Multi-env Matrix Report (Pro)"
+      },
+      {
+        "command": "envGuard.htmlReport",
+        "title": "Env Guard: HTML Report (Pro)"
+      },
+      {
+        "command": "envGuard.getPro",
+        "title": "Env Guard: Get Pro / See What Pro Adds…"
+      },
+      {
+        "command": "envGuard.enterLicenseKey",
+        "title": "Env Guard: Enter Pro License Key…"
+      }
+    ],
+    "configuration": {
+      "title": "Env Guard",
+      "properties": {
+        "envGuard.exampleFile": {
+          "type": "string",
+          "default": ".env.example",
+          "description": "Workspace-relative path of the example env file."
+        },
+        "envGuard.maskValues": {
+          "type": "boolean",
+          "default": false,
+          "description": "Decorate env values in the editor so they are harder to shoulder-surf. Values never leave your machine."
+        },
+        "envGuard.warnMissingGitignore": {
+          "type": "boolean",
+          "default": true,
+          "description": "Warn if a .env file exists and .gitignore does not appear to ignore it."
+        },
+        "envGuard.proLicense": {
+          "type": "string",
+          "default": "",
+          "description": "Gumroad license key from your receipt (XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX). Checked locally by format only. The extension does not contact Gumroad or any other server."
+        },
+        "envGuard.showProStatusBarItem": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a small \"Pro\" entry in the status bar after you have used the extension a few times (never shown if you have a license key or choose \"Don't show again\"). Turn off to hide it."
+        }
+      }
+    }
+  },
+  "galleryBanner": {
+    "color": "#1F3D32",
+    "theme": "dark"
+  }
+}

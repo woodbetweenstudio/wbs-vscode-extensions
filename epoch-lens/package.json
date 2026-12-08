@@ -1,0 +1,249 @@
+{
+  "name": "epoch-lens",
+  "displayName": "Timestamp & Epoch Converter (Epoch Lens)",
+  "description": "Unix timestamp and epoch converter: hover any epoch (s/ms/µs/ns) or ISO date to see UTC, local and relative time, convert in place, insert the current timestamp. Local only. All core features are free.",
+  "version": "1.0.3",
+  "publisher": "woodbetweenstudio",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Formatters"
+  ],
+  "keywords": [
+    "timestamp",
+    "epoch",
+    "unix timestamp",
+    "epoch converter",
+    "timestamp converter",
+    "unix time",
+    "epoch time",
+    "date converter",
+    "time converter",
+    "iso 8601",
+    "iso date",
+    "datetime",
+    "milliseconds",
+    "unix epoch",
+    "convert timestamp",
+    "timestamp hover",
+    "insert timestamp",
+    "current timestamp",
+    "timezone",
+    "time zone",
+    "utc",
+    "rfc 2822",
+    "rfc 3339",
+    "log timestamps",
+    "posix time",
+    "epoch to date",
+    "date to epoch",
+    "epoch to human",
+    "timestamp tooltip",
+    "log timestamps converter"
+  ],
+  "homepage": "https://woodbetweenstudio.gumroad.com",
+  "bugs": {
+    "url": "mailto:woodbetweenstudio+plugins@mail.grokbot.com"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "epochLens.convertSelection",
+        "title": "Convert Timestamp ⇄ Date (Selection)",
+        "category": "Epoch Lens"
+      },
+      {
+        "command": "epochLens.convertInput",
+        "title": "Convert a Timestamp or Date…",
+        "category": "Epoch Lens"
+      },
+      {
+        "command": "epochLens.insertNow",
+        "title": "Insert Current Timestamp…",
+        "category": "Epoch Lens"
+      },
+      {
+        "command": "epochLens.copyNow",
+        "title": "Copy Current Unix Timestamp",
+        "category": "Epoch Lens"
+      },
+      {
+        "command": "epochLens.switchUnit",
+        "title": "Switch Epoch Seconds ⇄ Milliseconds",
+        "category": "Epoch Lens"
+      },
+      {
+        "command": "epochLens.toggleInline",
+        "title": "Toggle Inline Dates for Epochs",
+        "category": "Epoch Lens"
+      },
+      {
+        "command": "epochLens.convertAll",
+        "title": "Convert All Timestamps in File (Pro)",
+        "category": "Epoch Lens"
+      },
+      {
+        "command": "epochLens.exportReport",
+        "title": "Export Timestamp Report: Markdown/CSV (Pro)",
+        "category": "Epoch Lens"
+      },
+      {
+        "command": "epochLens.insertPreset",
+        "title": "Insert or Convert with Format Preset (Pro)",
+        "category": "Epoch Lens"
+      },
+      {
+        "command": "epochLens.getPro",
+        "title": "Get Pro / See What Pro Adds…",
+        "category": "Epoch Lens"
+      },
+      {
+        "command": "epochLens.enterLicenseKey",
+        "title": "Enter Pro License Key…",
+        "category": "Epoch Lens"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "epochLens.convertSelection",
+          "group": "1_modification@90",
+          "when": "editorTextFocus"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "epochLens.convertSelection",
+        "key": "ctrl+alt+e",
+        "mac": "cmd+alt+e",
+        "when": "editorTextFocus && !editorReadonly"
+      }
+    ],
+    "configuration": {
+      "title": "Epoch Lens",
+      "properties": {
+        "epochLens.hover.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show UTC, local, ISO, epoch and relative time when hovering a Unix timestamp or ISO date."
+        },
+        "epochLens.inline.enabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Show the date inline after every Unix timestamp in the editor (handy for logs and JSON)."
+        },
+        "epochLens.inline.style": {
+          "type": "string",
+          "enum": [
+            "utc",
+            "local"
+          ],
+          "default": "utc",
+          "description": "Inline date style."
+        },
+        "epochLens.inline.languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [
+            "*"
+          ],
+          "description": "Language ids where inline dates are shown. Use \"*\" for all."
+        },
+        "epochLens.dateFormat": {
+          "type": "string",
+          "enum": [
+            "iso",
+            "isoLocal",
+            "rfc2822"
+          ],
+          "default": "iso",
+          "enumDescriptions": [
+            "ISO 8601 in UTC (2024-05-01T12:00:00.000Z)",
+            "ISO 8601 with local offset (2024-05-01T07:00:00-05:00)",
+            "RFC 2822 / HTTP date"
+          ],
+          "description": "Output when converting an epoch to a date."
+        },
+        "epochLens.epochUnit": {
+          "type": "string",
+          "enum": [
+            "s",
+            "ms"
+          ],
+          "default": "s",
+          "description": "Output unit when converting a date to an epoch, and for Copy Current Unix Timestamp."
+        },
+        "epochLens.assumeLocalForNaiveDates": {
+          "type": "boolean",
+          "default": false,
+          "description": "Read dates without an offset (2024-05-01 12:00) as local time instead of UTC."
+        },
+        "epochLens.minYear": {
+          "type": "number",
+          "default": 1990,
+          "description": "Hover and inline dates ignore numbers that would be earlier than this year (avoids false hits on IDs)."
+        },
+        "epochLens.maxYear": {
+          "type": "number",
+          "default": 2100,
+          "description": "Hover and inline dates ignore numbers that would be later than this year (avoids false hits on phone numbers and IDs)."
+        },
+        "epochLens.extraTimeZones": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Pro: extra IANA time zones to show in hover, convert and insert (e.g. \"America/New_York\", \"Europe/London\", \"Asia/Tokyo\")."
+        },
+        "epochLens.formatPresets": {
+          "type": "array",
+          "default": [],
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "pattern": {
+                "type": "string"
+              },
+              "timeZone": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "pattern"
+            ]
+          },
+          "description": "Pro: custom output formats. Tokens: YYYY YY MMM MM M DD D ddd HH H hh h mm ss SSS A a Z ZZ X x, [literal text]. Example: { \"name\": \"Log\", \"pattern\": \"YYYY-MM-DD HH:mm:ss.SSS Z\", \"timeZone\": \"UTC\" }."
+        },
+        "epochLens.proLicense": {
+          "type": "string",
+          "default": "",
+          "description": "Gumroad license key from your receipt (XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX). Checked locally by format only. The extension does not contact Gumroad or any other server."
+        },
+        "epochLens.showProStatusBarItem": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a small \"Pro\" entry in the status bar after you have used the extension a few times (never shown if you have a license key or choose \"Don't show again\"). Turn off to hide it."
+        }
+      }
+    }
+  },
+  "galleryBanner": {
+    "color": "#1F3D32",
+    "theme": "dark"
+  }
+}

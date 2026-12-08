@@ -1,0 +1,152 @@
+{
+  "name": "json-csv-bench",
+  "displayName": "CSV Viewer & JSON to CSV Converter (JSON & CSV Bench)",
+  "description": "View CSV as a table and convert JSON to CSV or CSV to JSON. Format, validate, minify and repair JSON. Runs locally, no network. All core features are free.",
+  "version": "1.0.5",
+  "publisher": "woodbetweenstudio",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Data Science",
+    "Formatters",
+    "Other"
+  ],
+  "keywords": [
+    "csv",
+    "json",
+    "csv viewer",
+    "json to csv",
+    "csv to json",
+    "csv table",
+    "csv preview",
+    "table preview",
+    "csv converter",
+    "json converter",
+    "convert csv",
+    "convert json",
+    "csv formatter",
+    "json formatter",
+    "format json",
+    "format csv",
+    "minify json",
+    "validate json",
+    "validate csv",
+    "jsonl",
+    "jsonc",
+    "ndjson",
+    "tsv",
+    "json array",
+    "data conversion",
+    "csv editor",
+    "preview csv",
+    "csv to excel",
+    "json to table",
+    "repair json"
+  ],
+  "homepage": "https://woodbetweenstudio.gumroad.com",
+  "bugs": {
+    "url": "mailto:woodbetweenstudio+plugins@mail.grokbot.com"
+  },
+  "activationEvents": [
+    "onLanguage:json",
+    "onLanguage:jsonc",
+    "onLanguage:jsonl",
+    "onLanguage:csv",
+    "onCommand:jsonCsvBench.formatJson",
+    "onCommand:jsonCsvBench.previewCsv"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "jsonCsvBench.formatJson",
+        "title": "JSON & CSV Bench: Format JSON"
+      },
+      {
+        "command": "jsonCsvBench.minifyJson",
+        "title": "JSON & CSV Bench: Minify JSON"
+      },
+      {
+        "command": "jsonCsvBench.validateJson",
+        "title": "JSON & CSV Bench: Validate JSON"
+      },
+      {
+        "command": "jsonCsvBench.repairCommas",
+        "title": "JSON & CSV Bench: Repair Trailing Commas and Format"
+      },
+      {
+        "command": "jsonCsvBench.sortKeys",
+        "title": "JSON & CSV Bench: Sort JSON Keys"
+      },
+      {
+        "command": "jsonCsvBench.jsonToCsv",
+        "title": "JSON & CSV Bench: Convert JSON to CSV"
+      },
+      {
+        "command": "jsonCsvBench.csvToJson",
+        "title": "JSON & CSV Bench: Convert CSV to JSON"
+      },
+      {
+        "command": "jsonCsvBench.validateCsv",
+        "title": "JSON & CSV Bench: Validate CSV"
+      },
+      {
+        "command": "jsonCsvBench.formatCsv",
+        "title": "JSON & CSV Bench: Format CSV"
+      },
+      {
+        "command": "jsonCsvBench.previewCsv",
+        "title": "JSON & CSV Bench: Preview CSV as Table"
+      },
+      {
+        "command": "jsonCsvBench.validateSchema",
+        "title": "JSON & CSV Bench: Validate Against JSON Schema (Pro)"
+      },
+      {
+        "command": "jsonCsvBench.diffJson",
+        "title": "JSON & CSV Bench: Diff Two JSON Editors (Pro)"
+      },
+      {
+        "command": "jsonCsvBench.toTypeScript",
+        "title": "JSON & CSV Bench: JSON to TypeScript Interface (Pro)"
+      },
+      {
+        "command": "jsonCsvBench.getPro",
+        "title": "JSON & CSV Bench: Get Pro / See What Pro Adds…"
+      },
+      {
+        "command": "jsonCsvBench.enterLicenseKey",
+        "title": "JSON & CSV Bench: Enter Pro License Key…"
+      }
+    ],
+    "configuration": {
+      "title": "JSON & CSV Bench",
+      "properties": {
+        "jsonCsvBench.indent": {
+          "type": "number",
+          "default": 2,
+          "minimum": 0,
+          "maximum": 8,
+          "description": "Indent size used when formatting JSON."
+        },
+        "jsonCsvBench.proLicense": {
+          "type": "string",
+          "default": "",
+          "description": "Gumroad license key from your receipt (XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX). Checked locally by format only. The extension does not contact Gumroad or any other server."
+        },
+        "jsonCsvBench.showProStatusBarItem": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a small \"Pro\" entry in the status bar after you have used the extension a few times (never shown if you have a license key or choose \"Don't show again\"). Turn off to hide it."
+        }
+      }
+    }
+  },
+  "galleryBanner": {
+    "color": "#1F3D32",
+    "theme": "dark"
+  }
+}

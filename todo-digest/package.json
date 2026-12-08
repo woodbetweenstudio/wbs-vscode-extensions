@@ -1,0 +1,154 @@
+{
+  "name": "todo-digest",
+  "displayName": "TODO FIXME Finder & Comment Export (Todo Digest)",
+  "description": "Find every TODO, FIXME, HACK and BUG comment in your workspace, jump to it, and export a checklist as Markdown, CSV or JSON. No ripgrep needed. All core features are free.",
+  "version": "1.0.5",
+  "publisher": "woodbetweenstudio",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "todo",
+    "fixme",
+    "hack",
+    "note",
+    "xxx",
+    "bug",
+    "todo comments",
+    "find todo",
+    "find fixme",
+    "FIXME comments",
+    "task comments",
+    "comment scanner",
+    "export todo",
+    "markdown export",
+    "csv export",
+    "json export",
+    "comment checklist",
+    "jump to todo",
+    "workspace scan",
+    "todo tag",
+    "fixme tag",
+    "bug comments",
+    "hack comments",
+    "comment export",
+    "todo finder",
+    "fixme finder",
+    "todo list",
+    "technical debt",
+    "todo list export",
+    "code comments"
+  ],
+  "homepage": "https://woodbetweenstudio.gumroad.com",
+  "bugs": {
+    "url": "mailto:woodbetweenstudio+plugins@mail.grokbot.com"
+  },
+  "activationEvents": [
+    "onView:todoDigest"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "todoDigest",
+          "title": "Todo Digest",
+          "icon": "media/activity.svg"
+        }
+      ]
+    },
+    "views": {
+      "todoDigest": [
+        {
+          "id": "todoDigest",
+          "name": "Comments"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "todoDigest.refresh",
+        "title": "Todo Digest: Refresh"
+      },
+      {
+        "command": "todoDigest.exportMarkdown",
+        "title": "Todo Digest: Export Markdown"
+      },
+      {
+        "command": "todoDigest.exportCsv",
+        "title": "Todo Digest: Export CSV"
+      },
+      {
+        "command": "todoDigest.exportJson",
+        "title": "Todo Digest: Export JSON"
+      },
+      {
+        "command": "todoDigest.exportGitHub",
+        "title": "Todo Digest: Export GitHub Issue List (Pro)"
+      },
+      {
+        "command": "todoDigest.exportHtml",
+        "title": "Todo Digest: Export HTML Report (Pro)"
+      },
+      {
+        "command": "todoDigest.groupByTag",
+        "title": "Todo Digest: Group by Tag"
+      },
+      {
+        "command": "todoDigest.groupByFile",
+        "title": "Todo Digest: Group by File"
+      },
+      {
+        "command": "todoDigest.getPro",
+        "title": "Todo Digest: Get Pro / See What Pro Adds…"
+      },
+      {
+        "command": "todoDigest.enterLicenseKey",
+        "title": "Todo Digest: Enter Pro License Key…"
+      }
+    ],
+    "configuration": {
+      "title": "Todo Digest",
+      "properties": {
+        "todoDigest.tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Additional tags to scan besides TODO, FIXME, HACK, NOTE, XXX, and BUG."
+        },
+        "todoDigest.include": {
+          "type": "string",
+          "default": "**/*.{js,jsx,ts,tsx,mjs,cjs,json,md,php,py,rb,go,rs,java,kt,cs,cpp,c,h,hpp,swift,css,scss,html,vue,svelte,yml,yaml,toml,sh,bash,zsh,env,txt}",
+          "description": "Glob of files to scan."
+        },
+        "todoDigest.maxFileBytes": {
+          "type": "number",
+          "default": 1048576,
+          "description": "Skip files larger than this many bytes."
+        },
+        "todoDigest.proLicense": {
+          "type": "string",
+          "default": "",
+          "description": "Gumroad license key from your receipt (XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX). Checked locally by format only. The extension does not contact Gumroad or any other server."
+        },
+        "todoDigest.showProStatusBarItem": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a small \"Pro\" entry in the status bar after you have used the extension a few times (never shown if you have a license key or choose \"Don't show again\"). Turn off to hide it."
+        }
+      }
+    }
+  },
+  "galleryBanner": {
+    "color": "#1F3D32",
+    "theme": "dark"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "name": "wbs-cron-lens",
+  "displayName": "Cron Expression Explainer (Cron Lens)",
+  "description": "Explain cron expressions in plain English: hover any crontab, GitHub Actions, Kubernetes CronJob or code schedule to see what it means and its next run times. Local only. All core features are free.",
+  "version": "1.0.3",
+  "publisher": "woodbetweenstudio",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Formatters"
+  ],
+  "keywords": [
+    "cron",
+    "crontab",
+    "cron expression",
+    "cron explainer",
+    "cron parser",
+    "cron schedule",
+    "cron job",
+    "cron syntax",
+    "cron to human",
+    "cron next run",
+    "cron hover",
+    "crontab guru",
+    "cron validator",
+    "cron description",
+    "schedule",
+    "scheduler",
+    "github actions cron",
+    "kubernetes cronjob",
+    "systemd timer",
+    "oncalendar",
+    "quartz",
+    "spring scheduled",
+    "airflow schedule",
+    "explain cron",
+    "human readable cron",
+    "cron translator",
+    "ci schedule",
+    "crontab explainer",
+    "cron to plain english",
+    "github actions schedule"
+  ],
+  "homepage": "https://woodbetweenstudio.gumroad.com",
+  "bugs": {
+    "url": "mailto:woodbetweenstudio+plugins@mail.grokbot.com"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "cronLens.explainSelection",
+        "title": "Explain Cron Expression (Selection or Cursor)",
+        "category": "Cron Lens"
+      },
+      {
+        "command": "cronLens.explainInput",
+        "title": "Explain a Cron Expression…",
+        "category": "Cron Lens"
+      },
+      {
+        "command": "cronLens.insertComment",
+        "title": "Insert Plain-English Comment Above Cron Line",
+        "category": "Cron Lens"
+      },
+      {
+        "command": "cronLens.copyNextRuns",
+        "title": "Copy Next Run Times",
+        "category": "Cron Lens"
+      },
+      {
+        "command": "cronLens.toggleInline",
+        "title": "Toggle Inline Cron Explanations",
+        "category": "Cron Lens"
+      },
+      {
+        "command": "cronLens.scanReport",
+        "title": "Cron Report for This File: Markdown/CSV (Pro)",
+        "category": "Cron Lens"
+      },
+      {
+        "command": "cronLens.toOnCalendar",
+        "title": "Convert Cron to systemd OnCalendar (Pro)",
+        "category": "Cron Lens"
+      },
+      {
+        "command": "cronLens.getPro",
+        "title": "Get Pro / See What Pro Adds…",
+        "category": "Cron Lens"
+      },
+      {
+        "command": "cronLens.enterLicenseKey",
+        "title": "Enter Pro License Key…",
+        "category": "Cron Lens"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "cronLens.explainSelection",
+          "group": "1_modification@91",
+          "when": "editorHasSelection"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "cronLens.explainSelection",
+        "key": "ctrl+alt+k",
+        "mac": "cmd+alt+k",
+        "when": "editorTextFocus"
+      }
+    ],
+    "configuration": {
+      "title": "Cron Lens",
+      "properties": {
+        "cronLens.hover.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a plain-English explanation and next run times when hovering a cron expression."
+        },
+        "cronLens.inline.enabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Show the plain-English meaning at the end of every line that contains a cron expression."
+        },
+        "cronLens.timeZone": {
+          "type": "string",
+          "default": "UTC",
+          "description": "IANA time zone for next-run times (e.g. America/Chicago), or \"local\" for this machine's zone. Cron itself runs in the scheduler's zone, so match it to your server."
+        },
+        "cronLens.extraTimeZones": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Pro: extra IANA time zones shown beside the main zone in hover, copy and reports."
+        },
+        "cronLens.proLicense": {
+          "type": "string",
+          "default": "",
+          "description": "Gumroad license key from your receipt (XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX). Checked locally by format only. The extension does not contact Gumroad or any other server."
+        },
+        "cronLens.showProStatusBarItem": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a small \"Pro\" entry in the status bar after you have used the extension a few times (never shown if you have a license key or choose \"Don't show again\"). Turn off to hide it."
+        }
+      }
+    }
+  },
+  "galleryBanner": {
+    "color": "#1F3D32",
+    "theme": "dark"
+  }
+}
