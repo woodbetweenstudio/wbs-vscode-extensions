@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.6 — 2026-12-11
+
+- README: the Free vs Pro table now sits right after the description and screenshots, with links to [JSON & CSV Bench Pro](https://woodbetweenstudio.gumroad.com/l/json-csv-bench-pro) and the [$15 VS Code Pro Bundle](https://woodbetweenstudio.gumroad.com/l/vscode-pro-bundle). It says plainly that the free version is complete and stays free.
+- New Command Palette entry **JSON & CSV Bench: Get Pro / Enter License**, which opens the same Free vs Pro picker (Pro page, $15 bundle, or enter a license key).
+- No new popups. Every free feature is unchanged and stays free.
+
 ## 1.0.5 — 2026-12-08
 
 - Fix: **JSON to TypeScript Interface** (Pro) no longer emits invalid TypeScript for an array root (`interface X {...}[]`); it now writes `export type X = {...}[];`, and nested indentation is corrected. Added tests.

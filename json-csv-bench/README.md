@@ -4,7 +4,32 @@ Publisher: **Wood Between Studio**
 
 **Stop pasting data into random websites.** Open any CSV (or a JSON array of objects) as a clean table, convert JSON to CSV and CSV back to JSON, and format, validate, minify or repair JSON, all inside VS Code. Your data never leaves your machine: no network calls, no telemetry, no account. Every core feature is free.
 
+## Screenshots
 
+![Preview a JSON array or CSV as a table](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/screenshots/json-csv-bench-1-csv-table-preview.png)
+
+![Validate JSON and repair trailing commas](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/screenshots/json-csv-bench-2-repair-validate.png)
+
+![Pro: JSON to TypeScript and JSON Schema checks](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/screenshots/json-csv-bench-3-pro-typescript-schema.png)
+
+
+
+## Free vs Pro
+
+The free version is complete and stays free. Pro ($5, one-time) only adds three optional extras.
+
+| Feature | Free | Pro ($5) |
+| --- | :-: | :-: |
+| CSV table preview, JSON ↔ CSV conversion | ✓ | ✓ |
+| Format, minify, validate, sort keys, repair trailing commas (JSON, JSONC, JSONL) | ✓ | ✓ |
+| Validate and normalize CSV | ✓ | ✓ |
+| Validate JSON against a JSON Schema file | — | ✓ |
+| Diff the two visible JSON editors | — | ✓ |
+| Generate TypeScript interfaces from JSON | — | ✓ |
+
+**[Get JSON & CSV Bench Pro ($5)](https://woodbetweenstudio.gumroad.com/l/json-csv-bench-pro)** · **[Get all five Wood Between Studio Pro unlocks for $15 with the VS Code Pro Bundle](https://woodbetweenstudio.gumroad.com/l/vscode-pro-bundle)**
+
+Already bought Pro? Run **JSON & CSV Bench: Get Pro / Enter License** from the Command Palette and choose **Enter license key** (or paste the key into `jsonCsvBench.proLicense`). The key is checked by format on your machine; the extension never contacts Gumroad or any server.
 
 ## Quick start
 
@@ -19,20 +44,6 @@ Publisher: **Wood Between Studio**
 - "This JSON has a trailing comma and the parser says unexpected token": **Repair Trailing Commas and Format**, or **Validate JSON** to jump to the first error.
 - "Is this CSV broken?": **Validate CSV** checks column counts and unclosed quotes and tells you the line.
 - "Make these keys stable for a diff": **Sort JSON Keys** (recursive).
-
-## Free vs Pro
-
-Everything in the left column is free, complete, and stays free. Pro ($5, one-time) only adds the right column.
-
-| Free (included) | Pro extras ($5) |
-| --- | --- |
-| CSV table preview, JSON ↔ CSV conversion | Validate JSON against a JSON Schema file |
-| Format, minify, validate, sort keys, repair trailing commas (JSON, JSONC, JSONL) | Diff the two visible JSON editors |
-| Validate and normalize CSV | Generate TypeScript interfaces from JSON |
-
-**[Get JSON & CSV Bench Pro on Gumroad](https://woodbetweenstudio.gumroad.com/l/json-csv-bench-pro)** · Already bought it? Run **JSON & CSV Bench: Enter Pro License Key…** from the Command Palette (or paste the key into `jsonCsvBench.proLicense`). The key is checked by format on your machine; the extension never contacts Gumroad or any server. Run **JSON & CSV Bench: Get Pro** any time to see this list inside VS Code.
-
-**[Get all five Wood Between Studio Pro unlocks for $15 with the VS Code Pro Bundle](https://woodbetweenstudio.gumroad.com/l/vscode-pro-bundle).**
 
 ## Free (complete)
 

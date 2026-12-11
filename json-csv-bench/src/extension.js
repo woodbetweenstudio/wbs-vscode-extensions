@@ -133,6 +133,11 @@ async function withEditor(callback) {
 
 function activate(context) {
   pro.register(context);
+  // Alias so "JSON & CSV Bench: Get Pro / Enter License" opens the same Free vs Pro
+  // picker, which offers both the Pro page and "Enter license key".
+  context.subscriptions.push(
+    vscode.commands.registerCommand('jsonCsvBench.getProEnterLicense', () => pro.showPro()),
+  );
   const commands = [
     vscode.commands.registerCommand('jsonCsvBench.formatJson', () =>
       withEditor(async (editor) => {

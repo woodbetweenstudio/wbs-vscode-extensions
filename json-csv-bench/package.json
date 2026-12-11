@@ -2,7 +2,7 @@
   "name": "json-csv-bench",
   "displayName": "CSV Viewer & JSON to CSV Converter (JSON & CSV Bench)",
   "description": "View CSV as a table and convert JSON to CSV or CSV to JSON. Format, validate, minify and repair JSON. Runs locally, no network. All core features are free.",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "publisher": "woodbetweenstudio",
   "license": "MIT",
   "icon": "media/icon.png",
@@ -48,7 +48,7 @@
   ],
   "homepage": "https://woodbetweenstudio.gumroad.com",
   "bugs": {
-    "url": "mailto:woodbetweenstudio+plugins@mail.grokbot.com"
+    "url": "https://github.com/woodbetweenstudio/wbs-vscode-extensions/issues"
   },
   "activationEvents": [
     "onLanguage:json",
@@ -120,6 +120,10 @@
       {
         "command": "jsonCsvBench.enterLicenseKey",
         "title": "JSON & CSV Bench: Enter Pro License Key…"
+      },
+      {
+        "command": "jsonCsvBench.getProEnterLicense",
+        "title": "JSON & CSV Bench: Get Pro / Enter License"
       }
     ],
     "configuration": {
@@ -148,5 +152,9 @@
   "galleryBanner": {
     "color": "#1F3D32",
     "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/woodbetweenstudio/wbs-vscode-extensions.git"
   }
 }
