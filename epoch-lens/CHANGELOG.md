@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4 — 2026-12-15
+
+- Listing: display name "Unix Timestamp & Epoch Converter (Epoch Lens)"; vague keywords replaced with "unix timestamp converter" and "timestamp to date". README: demo GIF and screenshots at the top (there were none before), Free vs Pro moved above Quick start. Added the repository and issues links to the listing.
+- No code changes. Every free feature is unchanged and stays free.
+
 ## 1.0.3 — 2026-12-08
 
 - Listing: README now leads with the problem it solves, adds a quick start and screenshots. Better keywords. No code changes.

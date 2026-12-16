@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.7 — 2026-12-15
+
+- Listing: display name now says "JSON to CSV / CSV to JSON Converter"; description mentions TSV and JSONL; keywords swapped (removed "csv to excel", which is not a feature); category "Other" replaced by "Visualization". README: demo GIF at the top, screenshots now served from this repository.
+- No code changes. Every free feature is unchanged and stays free.
+
 ## 1.0.6 — 2026-12-11
 
 - README: the Free vs Pro table now sits right after the description and screenshots, with links to [JSON & CSV Bench Pro](https://woodbetweenstudio.gumroad.com/l/json-csv-bench-pro) and the [$15 VS Code Pro Bundle](https://woodbetweenstudio.gumroad.com/l/vscode-pro-bundle). It says plainly that the free version is complete and stays free.

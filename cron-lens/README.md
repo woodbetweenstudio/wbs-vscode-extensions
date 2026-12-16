@@ -1,4 +1,4 @@
-# Cron Expression Explainer (Cron Lens)
+# Cron & Crontab Expression Explainer (Cron Lens)
 
 Publisher: **Wood Between Studio**
 
@@ -6,13 +6,13 @@ Publisher: **Wood Between Studio**
 
 `*/15 9-17 * * 1-5` → *Every 15 minutes, during 09:00 through 17:59, on weekdays (Monday through Friday)*
 
+![Cron Lens demo: hover a cron expression to read it in plain English](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/cron-lens/media/demo.gif)
 
+## Screenshots
 
-## Quick start
+![Hover a cron expression to read it in plain English and see the next runs](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/cron-lens/media/cron-lens-1-hover.png)
 
-1. Open a crontab, a GitHub Actions workflow (`schedule: - cron: ...`) or a Kubernetes CronJob.
-2. Hover the expression for the explanation and the next 3 runs.
-3. Select an expression and press `Ctrl+Alt+K` (`Cmd+Alt+K` on macOS), or run **Cron Lens: Insert Plain-English Comment Above Cron Line** to document it.
+![Pro: convert cron to systemd OnCalendar and report a whole file](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/cron-lens/media/cron-lens-2-pro-oncalendar.png)
 
 ## Free vs Pro
 
@@ -27,6 +27,12 @@ Everything in the left column is free, complete, and stays free. Pro ($5, one-ti
 **[Get Cron Lens Pro on Gumroad](https://woodbetweenstudio.gumroad.com/l/cron-lens-pro)** · Already bought it? Run **Cron Lens: Enter Pro License Key…** from the Command Palette (or paste the key into `cronLens.proLicense`). The key is checked by format on your machine; the extension never contacts Gumroad or any server. Run **Cron Lens: Get Pro** any time to see this list inside VS Code.
 
 **[Get all five Wood Between Studio Pro unlocks for $15 with the VS Code Pro Bundle](https://woodbetweenstudio.gumroad.com/l/vscode-pro-bundle).**
+
+## Quick start
+
+1. Open a crontab, a GitHub Actions workflow (`schedule: - cron: ...`) or a Kubernetes CronJob.
+2. Hover the expression for the explanation and the next 3 runs.
+3. Select an expression and press `Ctrl+Alt+K` (`Cmd+Alt+K` on macOS), or run **Cron Lens: Insert Plain-English Comment Above Cron Line** to document it.
 
 ## Free
 - Hover explanation and next 3 runs in your chosen time zone

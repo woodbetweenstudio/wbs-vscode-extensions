@@ -1,8 +1,8 @@
 {
   "name": "wbs-env-guard",
-  "displayName": ".env Compare & Validator (Env Guard)",
-  "description": "Find missing, extra, empty and duplicate keys by comparing .env with .env.example. Validate, sort and mask values. Nothing leaves your machine. All core features are free.",
-  "version": "1.0.5",
+  "displayName": "Dotenv .env Compare & Validator (Env Guard)",
+  "description": "Dotenv helper: find missing, extra, empty and duplicate keys by comparing your .env file with .env.example. Validate, sort and mask values. Nothing leaves your machine. All core features are free.",
+  "version": "1.0.6",
   "publisher": "woodbetweenstudio",
   "license": "MIT",
   "icon": "media/icon.png",
@@ -17,7 +17,6 @@
     "env",
     ".env",
     "dotenv",
-    "environment",
     "environment variables",
     ".env.example",
     ".env.sample",
@@ -28,11 +27,9 @@
     "compare env",
     "sort keys",
     "env gitignore",
-    "secrets",
     "mask values",
     "env.development",
     "env.production",
-    "env template",
     "env lint",
     "dotenv compare",
     "env validator",
@@ -43,11 +40,14 @@
     "dotenv validator",
     "missing env variables",
     "env checker",
-    "env file"
+    "env file",
+    "dotenv file",
+    ".env checker",
+    "missing env keys"
   ],
   "homepage": "https://woodbetweenstudio.gumroad.com",
   "bugs": {
-    "url": "mailto:woodbetweenstudio+plugins@mail.grokbot.com"
+    "url": "https://github.com/woodbetweenstudio/wbs-vscode-extensions/issues"
   },
   "activationEvents": [
     "workspaceContains:.env",
@@ -128,5 +128,10 @@
   "galleryBanner": {
     "color": "#1F3D32",
     "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/woodbetweenstudio/wbs-vscode-extensions.git",
+    "directory": "env-guard"
   }
 }

@@ -1,4 +1,4 @@
-# Timestamp & Epoch Converter (Epoch Lens)
+# Unix Timestamp & Epoch Converter (Epoch Lens)
 
 Publisher: **Wood Between Studio**
 
@@ -10,13 +10,13 @@ Publisher: **Wood Between Studio**
 2023-11-14T22:13:20Z            →  1700000000
 ```
 
+![Epoch Lens demo: hover a Unix timestamp, then convert it in place](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/epoch-lens/media/demo.gif)
 
+## Screenshots
 
-## Quick start
+![Hover a Unix timestamp to see UTC, local and relative time](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/epoch-lens/media/epoch-lens-1-hover.png)
 
-1. Hover a number like `1700000000` in a log, JSON response or database dump.
-2. Put the cursor on it and press `Ctrl+Alt+E` (`Cmd+Alt+E` on macOS) to convert epoch ⇄ date in place.
-3. Run **Epoch Lens: Toggle Inline Dates for Epochs** to see readable dates after every epoch in the file.
+![Convert epoch to date, or date to epoch, in place](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/epoch-lens/media/epoch-lens-2-convert-in-place.png)
 
 ## Free vs Pro
 
@@ -32,6 +32,12 @@ Everything in the left column is free, complete, and stays free. Pro ($5, one-ti
 **[Get Epoch Lens Pro on Gumroad](https://woodbetweenstudio.gumroad.com/l/epoch-lens-pro)** · Already bought it? Run **Epoch Lens: Enter Pro License Key…** from the Command Palette (or paste the key into `epochLens.proLicense`). The key is checked by format on your machine; the extension never contacts Gumroad or any server. Run **Epoch Lens: Get Pro** any time to see this list inside VS Code.
 
 **[Get all five Wood Between Studio Pro unlocks for $15 with the VS Code Pro Bundle](https://woodbetweenstudio.gumroad.com/l/vscode-pro-bundle).**
+
+## Quick start
+
+1. Hover a number like `1700000000` in a log, JSON response or database dump.
+2. Put the cursor on it and press `Ctrl+Alt+E` (`Cmd+Alt+E` on macOS) to convert epoch ⇄ date in place.
+3. Run **Epoch Lens: Toggle Inline Dates for Epochs** to see readable dates after every epoch in the file.
 
 ## Free (complete)
 

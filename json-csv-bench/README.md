@@ -1,18 +1,18 @@
-# CSV Viewer & JSON to CSV Converter (JSON & CSV Bench)
+# CSV Viewer & JSON to CSV / CSV to JSON Converter (JSON & CSV Bench)
 
 Publisher: **Wood Between Studio**
 
 **Stop pasting data into random websites.** Open any CSV (or a JSON array of objects) as a clean table, convert JSON to CSV and CSV back to JSON, and format, validate, minify or repair JSON, all inside VS Code. Your data never leaves your machine: no network calls, no telemetry, no account. Every core feature is free.
 
+![json-csv-bench demo: CSV table preview, JSON validation and repair, and Pro TypeScript and JSON Schema tools](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/json-csv-bench/media/demo.gif)
+
 ## Screenshots
 
-![Preview a JSON array or CSV as a table](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/screenshots/json-csv-bench-1-csv-table-preview.png)
+![Preview a JSON array or CSV as a table](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/json-csv-bench/media/json-csv-bench-1-csv-table-preview.png)
 
-![Validate JSON and repair trailing commas](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/screenshots/json-csv-bench-2-repair-validate.png)
+![Validate JSON and repair trailing commas](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/json-csv-bench/media/json-csv-bench-2-repair-validate.png)
 
-![Pro: JSON to TypeScript and JSON Schema checks](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/screenshots/json-csv-bench-3-pro-typescript-schema.png)
-
-
+![Pro: JSON to TypeScript and JSON Schema checks](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/json-csv-bench/media/json-csv-bench-3-pro-typescript-schema.png)
 
 ## Free vs Pro
 

@@ -1,24 +1,18 @@
-# .env Compare & Validator (Env Guard)
+# Dotenv .env Compare & Validator (Env Guard)
 
 Publisher: **Wood Between Studio**
 
 **Find out which environment variables are missing before your app crashes in staging.** Compare `.env` with `.env.example` to see missing, extra, empty and duplicate keys, validate syntax and jump to the first problem, sort keys, and mask secret values on screen. Everything stays on your machine: no network calls, no uploads. Every core feature is free.
 
+![Env Guard demo: compare .env with .env.example, then sort, mask and validate](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/env-guard/media/demo.gif)
 
+## Screenshots
 
-## Quick start
+![Compare .env with .env.example: missing, extra, empty and duplicate keys](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/env-guard/media/env-guard-1-compare.png)
 
-1. Open your `.env` file.
-2. Open the Command Palette and type **Env Guard**.
-3. Run **Env Guard: Compare with .env.example** for the missing/extra/empty/duplicate report, or **Env Guard: Validate Current File** to jump to the first syntax issue.
+![Sort keys, mask values and validate syntax](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/env-guard/media/env-guard-2-sort-mask-validate.png)
 
-## What problems it solves
-
-- "A teammate added a variable and my app broke": see keys missing from your `.env`.
-- "Which keys are leftovers?": see extra keys that are not in `.env.example`.
-- "Why is this value empty?": empty keys are listed.
-- "Did I commit my secrets?": a warning appears when `.env` exists but `.gitignore` does not appear to ignore it.
-- "Messy file": sort keys while keeping comment blocks with the key they precede.
+![Pro: multi-environment matrix report](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/env-guard/media/env-guard-3-pro-matrix.png)
 
 ## Free vs Pro
 
@@ -33,6 +27,20 @@ Everything in the left column is free, complete, and stays free. Pro ($7, one-ti
 **[Get Env Guard Pro on Gumroad](https://woodbetweenstudio.gumroad.com/l/env-guard-pro)** · Already bought it? Run **Env Guard: Enter Pro License Key…** from the Command Palette (or paste the key into `envGuard.proLicense`). The key is checked by format on your machine; the extension never contacts Gumroad or any server. Run **Env Guard: Get Pro** any time to see this list inside VS Code.
 
 **[Get all five Wood Between Studio Pro unlocks for $15 with the VS Code Pro Bundle](https://woodbetweenstudio.gumroad.com/l/vscode-pro-bundle).**
+
+## Quick start
+
+1. Open your `.env` file.
+2. Open the Command Palette and type **Env Guard**.
+3. Run **Env Guard: Compare with .env.example** for the missing/extra/empty/duplicate report, or **Env Guard: Validate Current File** to jump to the first syntax issue.
+
+## What problems it solves
+
+- "A teammate added a variable and my app broke": see keys missing from your `.env`.
+- "Which keys are leftovers?": see extra keys that are not in `.env.example`.
+- "Why is this value empty?": empty keys are listed.
+- "Did I commit my secrets?": a warning appears when `.env` exists but `.gitignore` does not appear to ignore it.
+- "Messy file": sort keys while keeping comment blocks with the key they precede.
 
 ## Free (complete)
 

@@ -1,23 +1,18 @@
-# TODO FIXME Finder & Comment Export (Todo Digest)
+# TODO FIXME Finder: Comment Tree & Export (Todo Digest)
 
 Publisher: **Wood Between Studio**
 
 **See every TODO, FIXME, HACK and BUG comment in your project in one tree, jump to any of them, and export the list.** Todo Digest scans the workspace with the VS Code file API (no ripgrep or extra search binary needed), skips large and binary files, and keeps everything on your machine. Every core feature is free.
 
+![Todo Digest demo: TODO and FIXME comments in one tree, and the exported checklist](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/todo-digest/media/demo.gif)
 
+## Screenshots
 
-## Quick start
+![Every TODO, FIXME, HACK and BUG comment in one tree; click to jump](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/todo-digest/media/todo-digest-1-tree-and-jump.png)
 
-1. Open a folder in VS Code and click the **Todo Digest** icon in the Activity Bar.
-2. Click any comment to jump to its line. Group by tag or by file.
-3. Run **Todo Digest: Export Markdown** (or **Export CSV** / **Export JSON**) from the Command Palette to get the checklist in a new editor tab.
+![Export the TODO list as Markdown](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/todo-digest/media/todo-digest-2-export.png)
 
-## What problems it solves
-
-- "What did we leave unfinished before the release?": one tree of every TODO/FIXME with file and line.
-- "Send the list to my team": export Markdown, CSV or JSON.
-- "Who owns this?": parses assignees such as `TODO(@sam): add tests`.
-- "We use our own tags": add them in `todoDigest.tags`.
+![Pro: GitHub-style issue checklist export](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/todo-digest/media/todo-digest-3-pro-issue-checklist.png)
 
 ## Free vs Pro
 
@@ -32,6 +27,19 @@ Everything in the left column is free, complete, and stays free. Pro ($7, one-ti
 **[Get Todo Digest Pro on Gumroad](https://woodbetweenstudio.gumroad.com/l/todo-digest-pro)** · Already bought it? Run **Todo Digest: Enter Pro License Key…** from the Command Palette (or paste the key into `todoDigest.proLicense`). The key is checked by format on your machine; the extension never contacts Gumroad or any server. Run **Todo Digest: Get Pro** any time to see this list inside VS Code.
 
 **[Get all five Wood Between Studio Pro unlocks for $15 with the VS Code Pro Bundle](https://woodbetweenstudio.gumroad.com/l/vscode-pro-bundle).**
+
+## Quick start
+
+1. Open a folder in VS Code and click the **Todo Digest** icon in the Activity Bar.
+2. Click any comment to jump to its line. Group by tag or by file.
+3. Run **Todo Digest: Export Markdown** (or **Export CSV** / **Export JSON**) from the Command Palette to get the checklist in a new editor tab.
+
+## What problems it solves
+
+- "What did we leave unfinished before the release?": one tree of every TODO/FIXME with file and line.
+- "Send the list to my team": export Markdown, CSV or JSON.
+- "Who owns this?": parses assignees such as `TODO(@sam): add tests`.
+- "We use our own tags": add them in `todoDigest.tags`.
 
 ## Free (complete)
 

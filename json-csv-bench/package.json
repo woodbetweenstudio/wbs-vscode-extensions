@@ -1,8 +1,8 @@
 {
   "name": "json-csv-bench",
-  "displayName": "CSV Viewer & JSON to CSV Converter (JSON & CSV Bench)",
-  "description": "View CSV as a table and convert JSON to CSV or CSV to JSON. Format, validate, minify and repair JSON. Runs locally, no network. All core features are free.",
-  "version": "1.0.6",
+  "displayName": "CSV Viewer & JSON to CSV / CSV to JSON Converter (JSON & CSV Bench)",
+  "description": "View CSV and TSV files as a table, convert JSON to CSV and CSV to JSON, and format, validate, minify or repair JSON and JSONL. Runs locally, no network. All core features are free.",
+  "version": "1.0.7",
   "publisher": "woodbetweenstudio",
   "license": "MIT",
   "icon": "media/icon.png",
@@ -11,8 +11,8 @@
   },
   "categories": [
     "Data Science",
-    "Formatters",
-    "Other"
+    "Visualization",
+    "Formatters"
   ],
   "keywords": [
     "csv",
@@ -22,7 +22,6 @@
     "csv to json",
     "csv table",
     "csv preview",
-    "table preview",
     "csv converter",
     "json converter",
     "convert csv",
@@ -39,12 +38,13 @@
     "ndjson",
     "tsv",
     "json array",
-    "data conversion",
     "csv editor",
     "preview csv",
-    "csv to excel",
     "json to table",
-    "repair json"
+    "repair json",
+    "csv to json converter",
+    "json to csv converter",
+    "tsv viewer"
   ],
   "homepage": "https://woodbetweenstudio.gumroad.com",
   "bugs": {

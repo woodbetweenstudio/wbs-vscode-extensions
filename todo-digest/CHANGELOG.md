@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6 — 2026-12-15
+
+- Listing: display name "TODO FIXME Finder: Comment Tree & Export (Todo Digest)"; description mentions the tree view and TODO list export; generic keywords (note, xxx, bug) replaced with specific ones. README: demo GIF and screenshots at the top (there were none before), Free vs Pro moved above Quick start. Added the repository and issues links to the listing.
+- No code changes. Every free feature is unchanged and stays free.
+
 ## 1.0.5 — 2026-12-08
 
 - Listing: README now leads with the problems it solves and adds a quick start. Better keywords and description. No code changes.
