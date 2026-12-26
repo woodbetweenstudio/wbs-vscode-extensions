@@ -1,0 +1,232 @@
+{
+  "name": "wbs-focus-cadence",
+  "displayName": "%displayName%",
+  "description": "%description%",
+  "version": "1.0.0",
+  "publisher": "woodbetweenstudio",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "pomodoro",
+    "pomodoro timer",
+    "focus timer",
+    "deep work",
+    "focus",
+    "timer",
+    "productivity",
+    "habit tracker",
+    "habit",
+    "streak",
+    "2027",
+    "2027 goals",
+    "new year",
+    "resolutions",
+    "goal tracker",
+    "time tracking",
+    "break reminder",
+    "ultradian",
+    "status bar timer",
+    "focus dashboard",
+    "study timer",
+    "work timer"
+  ],
+  "homepage": "https://woodbetweenstudio.gumroad.com",
+  "bugs": {
+    "url": "mailto:woodbetweenstudio+plugins@mail.grokbot.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/woodbetweenstudio/wbs-vscode-extensions.git"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/extension.js",
+  "l10n": "./l10n",
+  "contributes": {
+    "commands": [
+      {
+        "command": "focusCadence.start",
+        "title": "%cmd.start%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.toggle",
+        "title": "%cmd.toggle%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.pause",
+        "title": "%cmd.pause%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.resume",
+        "title": "%cmd.resume%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.stop",
+        "title": "%cmd.stop%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.reset",
+        "title": "%cmd.reset%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.skipBreak",
+        "title": "%cmd.skipBreak%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.menu",
+        "title": "%cmd.menu%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.openDashboard",
+        "title": "%cmd.openDashboard%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.setDailyGoal",
+        "title": "%cmd.setDailyGoal%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.exportLog",
+        "title": "%cmd.exportLog%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.managePresets",
+        "title": "%cmd.managePresets%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.setProjectBudget",
+        "title": "%cmd.setProjectBudget%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.weeklyReport",
+        "title": "%cmd.weeklyReport%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.getPro",
+        "title": "%cmd.getPro%",
+        "category": "Focus Cadence"
+      },
+      {
+        "command": "focusCadence.enterLicenseKey",
+        "title": "%cmd.enterLicenseKey%",
+        "category": "Focus Cadence"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "focusCadence.toggle",
+        "key": "ctrl+alt+p",
+        "mac": "cmd+alt+p"
+      }
+    ],
+    "configuration": {
+      "title": "%config.title%",
+      "properties": {
+        "focusCadence.dailyGoalMinutes": {
+          "type": "number",
+          "default": 120,
+          "minimum": 1,
+          "maximum": 1440,
+          "description": "%cfg.dailyGoalMinutes%"
+        },
+        "focusCadence.defaultPreset": {
+          "type": "string",
+          "enum": [
+            "classic",
+            "deep",
+            "ultradian",
+            "custom"
+          ],
+          "enumDescriptions": [
+            "%cfg.preset.classic%",
+            "%cfg.preset.deep%",
+            "%cfg.preset.ultradian%",
+            "%cfg.preset.custom%"
+          ],
+          "default": "classic",
+          "description": "%cfg.defaultPreset%"
+        },
+        "focusCadence.customFocusMinutes": {
+          "type": "number",
+          "default": 25,
+          "minimum": 1,
+          "maximum": 240,
+          "description": "%cfg.customFocusMinutes%"
+        },
+        "focusCadence.customBreakMinutes": {
+          "type": "number",
+          "default": 5,
+          "minimum": 1,
+          "maximum": 240,
+          "description": "%cfg.customBreakMinutes%"
+        },
+        "focusCadence.askForGoal": {
+          "type": "boolean",
+          "default": true,
+          "description": "%cfg.askForGoal%"
+        },
+        "focusCadence.autoStartBreak": {
+          "type": "boolean",
+          "default": true,
+          "description": "%cfg.autoStartBreak%"
+        },
+        "focusCadence.notifyOnComplete": {
+          "type": "boolean",
+          "default": true,
+          "description": "%cfg.notifyOnComplete%"
+        },
+        "focusCadence.autoWeeklyReport": {
+          "type": "boolean",
+          "default": false,
+          "description": "%cfg.autoWeeklyReport%"
+        },
+        "focusCadence.proLicense": {
+          "type": "string",
+          "default": "",
+          "description": "%cfg.proLicense%"
+        },
+        "focusCadence.showProStatusBarItem": {
+          "type": "boolean",
+          "default": true,
+          "description": "%cfg.showProStatusBarItem%"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p tsconfig.build.json",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc -p tsconfig.json && node --test 'out/test/*.test.js'",
+    "package": "npm run compile && vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/vscode": "1.85.0",
+    "typescript": "5.9.3"
+  },
+  "galleryBanner": {
+    "color": "#1F3D32",
+    "theme": "dark"
+  }
+}

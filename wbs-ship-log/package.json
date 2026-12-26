@@ -1,0 +1,395 @@
+{
+  "name": "wbs-ship-log",
+  "displayName": "%displayName%",
+  "description": "%description%",
+  "version": "1.0.0",
+  "publisher": "woodbetweenstudio",
+  "author": {
+    "name": "Wood Between Studio"
+  },
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "2027",
+    "goals",
+    "resolutions",
+    "new year resolutions",
+    "streak",
+    "habit tracker",
+    "ship log",
+    "daily log",
+    "developer goals",
+    "okr",
+    "heatmap",
+    "contribution graph",
+    "productivity",
+    "focus",
+    "standup",
+    "retro",
+    "git log",
+    "changelog",
+    "goal tracker",
+    "2027 goals"
+  ],
+  "homepage": "https://woodbetweenstudio.gumroad.com",
+  "bugs": {
+    "url": "mailto:woodbetweenstudio+plugins@mail.grokbot.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/woodbetweenstudio/wbs-vscode-extensions.git"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/extension.js",
+  "l10n": "./l10n",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.js",
+    "package": "npm run build && vsce package --no-dependencies"
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "shipLog",
+          "title": "%viewContainer.title%",
+          "icon": "media/activity.svg"
+        }
+      ]
+    },
+    "views": {
+      "shipLog": [
+        {
+          "id": "shipLog.goals",
+          "name": "%view.goals%"
+        },
+        {
+          "id": "shipLog.daily",
+          "name": "%view.daily%"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "shipLog.openDashboard",
+        "title": "%cmd.openDashboard%",
+        "category": "%category%",
+        "icon": "$(dashboard)"
+      },
+      {
+        "command": "shipLog.logToday",
+        "title": "%cmd.logToday%",
+        "category": "%category%",
+        "icon": "$(rocket)"
+      },
+      {
+        "command": "shipLog.importGit",
+        "title": "%cmd.importGit%",
+        "category": "%category%",
+        "icon": "$(git-commit)"
+      },
+      {
+        "command": "shipLog.addGoal",
+        "title": "%cmd.addGoal%",
+        "category": "%category%",
+        "icon": "$(add)"
+      },
+      {
+        "command": "shipLog.editGoalProgress",
+        "title": "%cmd.editGoalProgress%",
+        "category": "%category%"
+      },
+      {
+        "command": "shipLog.toggleGoal",
+        "title": "%cmd.toggleGoal%",
+        "category": "%category%",
+        "icon": "$(check)"
+      },
+      {
+        "command": "shipLog.tagGoal",
+        "title": "%cmd.tagGoal%",
+        "category": "%category%"
+      },
+      {
+        "command": "shipLog.editGoalTitle",
+        "title": "%cmd.editGoalTitle%",
+        "category": "%category%",
+        "icon": "$(edit)"
+      },
+      {
+        "command": "shipLog.archiveGoal",
+        "title": "%cmd.archiveGoal%",
+        "category": "%category%",
+        "icon": "$(archive)"
+      },
+      {
+        "command": "shipLog.unarchiveGoal",
+        "title": "%cmd.unarchiveGoal%",
+        "category": "%category%"
+      },
+      {
+        "command": "shipLog.deleteGoal",
+        "title": "%cmd.deleteGoal%",
+        "category": "%category%",
+        "icon": "$(trash)"
+      },
+      {
+        "command": "shipLog.filterGoals",
+        "title": "%cmd.filterGoals%",
+        "category": "%category%",
+        "icon": "$(filter)"
+      },
+      {
+        "command": "shipLog.groupGoals",
+        "title": "%cmd.groupGoals%",
+        "category": "%category%"
+      },
+      {
+        "command": "shipLog.toggleArchived",
+        "title": "%cmd.toggleArchived%",
+        "category": "%category%",
+        "icon": "$(eye)"
+      },
+      {
+        "command": "shipLog.browseDay",
+        "title": "%cmd.browseDay%",
+        "category": "%category%",
+        "icon": "$(history)"
+      },
+      {
+        "command": "shipLog.deleteShip",
+        "title": "%cmd.deleteShip%",
+        "category": "%category%",
+        "icon": "$(trash)"
+      },
+      {
+        "command": "shipLog.exportRecap",
+        "title": "%cmd.exportRecap%",
+        "category": "%category%",
+        "icon": "$(export)"
+      },
+      {
+        "command": "shipLog.refresh",
+        "title": "%cmd.refresh%",
+        "category": "%category%",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "shipLog.proRollup",
+        "title": "%cmd.proRollup%",
+        "category": "%category%"
+      },
+      {
+        "command": "shipLog.proOkrTemplates",
+        "title": "%cmd.proOkrTemplates%",
+        "category": "%category%"
+      },
+      {
+        "command": "shipLog.proFridayDigest",
+        "title": "%cmd.proFridayDigest%",
+        "category": "%category%"
+      },
+      {
+        "command": "shipLog.getPro",
+        "title": "%cmd.getPro%",
+        "category": "%category%"
+      },
+      {
+        "command": "shipLog.enterLicenseKey",
+        "title": "%cmd.enterLicenseKey%",
+        "category": "%category%"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "shipLog.openDashboard",
+          "when": "view == shipLog.goals",
+          "group": "navigation@1"
+        },
+        {
+          "command": "shipLog.addGoal",
+          "when": "view == shipLog.goals",
+          "group": "navigation@2"
+        },
+        {
+          "command": "shipLog.filterGoals",
+          "when": "view == shipLog.goals",
+          "group": "navigation@3"
+        },
+        {
+          "command": "shipLog.groupGoals",
+          "when": "view == shipLog.goals",
+          "group": "overflow"
+        },
+        {
+          "command": "shipLog.toggleArchived",
+          "when": "view == shipLog.goals",
+          "group": "overflow"
+        },
+        {
+          "command": "shipLog.logToday",
+          "when": "view == shipLog.daily",
+          "group": "navigation@1"
+        },
+        {
+          "command": "shipLog.importGit",
+          "when": "view == shipLog.daily",
+          "group": "navigation@2"
+        },
+        {
+          "command": "shipLog.browseDay",
+          "when": "view == shipLog.daily",
+          "group": "navigation@3"
+        },
+        {
+          "command": "shipLog.exportRecap",
+          "when": "view == shipLog.daily",
+          "group": "overflow"
+        },
+        {
+          "command": "shipLog.refresh",
+          "when": "view == shipLog.goals || view == shipLog.daily",
+          "group": "overflow"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "shipLog.toggleGoal",
+          "when": "view == shipLog.goals && (viewItem == goal || viewItem == goalDone)",
+          "group": "inline@1"
+        },
+        {
+          "command": "shipLog.editGoalProgress",
+          "when": "view == shipLog.goals && viewItem =~ /^goal/",
+          "group": "context@1"
+        },
+        {
+          "command": "shipLog.tagGoal",
+          "when": "view == shipLog.goals && viewItem =~ /^goal/",
+          "group": "context@2"
+        },
+        {
+          "command": "shipLog.editGoalTitle",
+          "when": "view == shipLog.goals && viewItem =~ /^goal/",
+          "group": "context@3"
+        },
+        {
+          "command": "shipLog.archiveGoal",
+          "when": "view == shipLog.goals && (viewItem == goal || viewItem == goalDone)",
+          "group": "context@4"
+        },
+        {
+          "command": "shipLog.unarchiveGoal",
+          "when": "view == shipLog.goals && viewItem == goalArchived",
+          "group": "context@4"
+        },
+        {
+          "command": "shipLog.deleteGoal",
+          "when": "view == shipLog.goals && viewItem =~ /^goal/",
+          "group": "context@5"
+        },
+        {
+          "command": "shipLog.deleteShip",
+          "when": "view == shipLog.daily && viewItem == ship",
+          "group": "inline@1"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "%config.title%",
+      "properties": {
+        "shipLog.showStatusBar": {
+          "type": "boolean",
+          "default": true,
+          "description": "%config.showStatusBar%"
+        },
+        "shipLog.weekStartsOn": {
+          "type": "string",
+          "enum": [
+            "sunday",
+            "monday"
+          ],
+          "default": "sunday",
+          "description": "%config.weekStartsOn%"
+        },
+        "shipLog.importOnlyMyCommits": {
+          "type": "boolean",
+          "default": true,
+          "description": "%config.importOnlyMyCommits%"
+        },
+        "shipLog.okrTemplates": {
+          "type": "array",
+          "default": [],
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "objective": {
+                "type": "string"
+              },
+              "keyResults": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "category": {
+                "type": "string",
+                "enum": [
+                  "Code",
+                  "Learning",
+                  "Health/Fitness",
+                  "Shipping",
+                  "Career"
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "objective",
+              "keyResults"
+            ]
+          },
+          "description": "%config.okrTemplates%"
+        },
+        "shipLog.fridayDigest.auto": {
+          "type": "boolean",
+          "default": true,
+          "description": "%config.fridayDigestAuto%"
+        },
+        "shipLog.proLicense": {
+          "type": "string",
+          "default": "",
+          "description": "%config.proLicense%"
+        },
+        "shipLog.showProStatusBarItem": {
+          "type": "boolean",
+          "default": true,
+          "description": "%config.showProStatusBarItem%"
+        }
+      }
+    }
+  },
+  "galleryBanner": {
+    "color": "#1F3D32",
+    "theme": "dark"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/vscode": "1.85.0",
+    "typescript": "^7"
+  }
+}
