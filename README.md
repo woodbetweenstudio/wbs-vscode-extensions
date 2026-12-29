@@ -2,6 +2,17 @@
 
 Small, local-first VS Code extensions by **Wood Between Studio**. Every core feature is free and MIT licensed. No telemetry, no accounts, no network calls. Optional one-time Pro unlocks add extras.
 
+## New for 2027: download directly
+
+| Extension | What it does | Download (.vsix) | Pro |
+| --- | --- | --- | --- |
+| [Ship Log 2027](wbs-ship-log) | 2027 goals and resolutions, daily ship log, git commit import, streaks and a 52-week heatmap | [wbs-ship-log-1.0.0.vsix](https://github.com/woodbetweenstudio/wbs-vscode-extensions/releases/download/wbs-ship-log-v1.0.0/wbs-ship-log-1.0.0.vsix) ([release notes](https://github.com/woodbetweenstudio/wbs-vscode-extensions/releases/tag/wbs-ship-log-v1.0.0)) | [$7](https://woodbetweenstudio.gumroad.com/l/ship-log-2027-pro) |
+| [Focus Cadence](wbs-focus-cadence) | Pomodoro and deep-work timer in the status bar, session goals, daily focus target, streaks and a focus dashboard | [wbs-focus-cadence-1.0.0.vsix](https://github.com/woodbetweenstudio/wbs-vscode-extensions/releases/download/wbs-focus-cadence-v1.0.0/wbs-focus-cadence-1.0.0.vsix) ([release notes](https://github.com/woodbetweenstudio/wbs-vscode-extensions/releases/tag/wbs-focus-cadence-v1.0.0)) | [$5](https://woodbetweenstudio.gumroad.com/l/focus-cadence-pro) |
+
+Install a downloaded file with `code --install-extension <file>.vsix`, or in VS Code open the Extensions view, click **...**, and choose **Install from VSIX...**. Both are free and complete, localized in English, Deutsch, Español and Français, and run entirely on your machine.
+
+## All extensions
+
 | Extension | What it fixes | Marketplace | Pro |
 | --- | --- | --- | --- |
 | [JSON & CSV Bench](json-csv-bench) | View CSV as a table, JSON ⇄ CSV, format/validate/repair JSON | [install](https://marketplace.visualstudio.com/items?itemName=woodbetweenstudio.json-csv-bench) | [$5](https://woodbetweenstudio.gumroad.com/l/json-csv-bench-pro) |
