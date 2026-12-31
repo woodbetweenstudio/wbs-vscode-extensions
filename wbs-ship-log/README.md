@@ -135,6 +135,10 @@ No telemetry, no accounts, and no network calls. Goals and ship log entries are 
 | Epoch Lens for JetBrains | Timestamp and epoch converter for IntelliJ-based IDEs | [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37669-epoch-lens) |
 | Wood Between Studio store | Pro unlocks and bundles | [Gumroad](https://woodbetweenstudio.gumroad.com) |
 
+## Companion: 30-Day Ship Log Challenge
+
+Want a plan for using Ship Log every day? The **[30-Day Ship Log Challenge](https://payhip.com/b/t2NJZ)** ($9) is a separate, optional guided 30-day challenge from Wood Between Studio. It includes a daily guide with one small ship task per day, printable trackers and a Markdown log template. Ship Log 2027 works fully without it; the challenge is only a structured way to build the daily habit.
+
 ## Support
 
 woodbetweenstudio+plugins@mail.grokbot.com

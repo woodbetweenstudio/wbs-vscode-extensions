@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 — 2026-12-31
+
+- README only, no functional changes: added a short section linking the optional companion 30-Day Ship Log Challenge ($9, Payhip).
+
 ## 1.0.1 — 2026-12-31
 
 - Listing update only, no functional changes: added search keywords (coding streak, developer journal, dev log, work log, daily standup, progress tracker and more) and named the developer journal in the description.
