@@ -53,7 +53,7 @@ Everything in the left column is free, complete, and stays free. Pro ($5, one-ti
 | URL-safe Base64, padding and wrap settings | Decode a Base64 string or data URI back into a binary file |
 | Hex dump for binary results, Base64 inspector, clear errors | Batch-encode a folder into a JSON manifest, data-URI manifest, or CSS custom properties |
 
-[Get Base64 Bench Pro on Gumroad ($5)](https://woodbetweenstudio.gumroad.com/l/base64-bench-pro). After purchase, Gumroad shows a license key like `XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX`. Run **Base64 Bench: Enter Pro License Key…** and paste it. The key is checked on your machine by format only and is stored in your VS Code settings; the extension never contacts Gumroad or any other server.
+Base64 Bench Pro is a one-time $5 purchase on the Wood Between Studio Gumroad store. After purchase, Gumroad shows a license key like `XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX`. Run **Base64 Bench: Enter Pro License Key…** and paste it. The key is checked on your machine by format only and is stored in your VS Code settings; the extension never contacts Gumroad or any other server.
 
 ## Privacy
 
