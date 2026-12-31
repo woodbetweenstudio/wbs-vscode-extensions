@@ -1,0 +1,67 @@
+{
+  "name": "wbs-pack",
+  "displayName": "WBS Developer Tools Pack: JSON/CSV, Epoch, Cron, TODO, .env, Base64, Focus & Ship Log",
+  "description": "Install all 8 free, local-first Wood Between Studio VS Code tools at once: CSV/JSON, timestamps, cron, TODOs, .env checks, Base64, focus timer and 2027 ship log.",
+  "version": "1.0.0",
+  "publisher": "woodbetweenstudio",
+  "author": {
+    "name": "Wood Between Studio"
+  },
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Extension Packs"
+  ],
+  "keywords": [
+    "extension pack",
+    "developer tools",
+    "json",
+    "csv",
+    "csv viewer",
+    "unix timestamp",
+    "epoch",
+    "cron",
+    "crontab",
+    "todo",
+    "fixme",
+    "dotenv",
+    ".env",
+    "base64",
+    "pomodoro",
+    "focus timer",
+    "habit tracker",
+    "2027",
+    "goals",
+    "ship log",
+    "productivity",
+    "local"
+  ],
+  "homepage": "https://github.com/woodbetweenstudio/wbs-vscode-extensions",
+  "bugs": {
+    "url": "mailto:woodbetweenstudio+plugins@mail.grokbot.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/woodbetweenstudio/wbs-vscode-extensions.git"
+  },
+  "extensionPack": [
+    "woodbetweenstudio.json-csv-bench",
+    "woodbetweenstudio.epoch-lens",
+    "woodbetweenstudio.wbs-cron-lens",
+    "woodbetweenstudio.todo-digest",
+    "woodbetweenstudio.wbs-env-guard",
+    "woodbetweenstudio.wbs-base64",
+    "woodbetweenstudio.wbs-focus-cadence",
+    "woodbetweenstudio.wbs-ship-log"
+  ],
+  "galleryBanner": {
+    "color": "#1F3D32",
+    "theme": "dark"
+  },
+  "scripts": {
+    "package": "vsce package"
+  }
+}
