@@ -2,11 +2,11 @@
 
 Publisher: **Wood Between Studio**
 
-**Protect your deep-work time without leaving VS Code.** Focus Cadence puts a clean Pomodoro / deep-work countdown in the status bar, lets you tag each block with a session goal, tracks your daily focus target and streak, and shows a theme-aware **Focus & 2027 Habit Dashboard** with your last 7 days, focus by project and recent sessions. Everything runs locally: no network calls, no telemetry, no account. Every core feature is free.
+**Protect your deep-work time without leaving VS Code.** Focus Cadence puts a clean Pomodoro / deep-work countdown timer in the status bar, lets you tag each block with a session goal, tracks your daily focus target and streak, and shows a theme-aware **Focus & 2027 Habit Dashboard** with your last 7 days, focus by project and recent sessions. Everything runs locally: no network calls, no telemetry, no account. Every core feature is free.
 
-![Focus Cadence dashboard](media/screenshot-dashboard.png)
+![Focus Cadence dashboard](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/wbs-focus-cadence/media/screenshot-dashboard.png)
 
-![Focus Cadence status bar timer and preset picker](media/screenshot-statusbar.png)
+![Focus Cadence status bar timer and preset picker](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/wbs-focus-cadence/media/screenshot-statusbar.png)
 
 ## Quick start
 

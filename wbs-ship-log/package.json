@@ -2,7 +2,7 @@
   "name": "wbs-ship-log",
   "displayName": "%displayName%",
   "description": "%description%",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "woodbetweenstudio",
   "author": {
     "name": "Wood Between Studio"
@@ -36,7 +36,16 @@
     "git log",
     "changelog",
     "goal tracker",
-    "2027 goals"
+    "2027 goals",
+    "coding streak",
+    "developer journal",
+    "dev log",
+    "work log",
+    "daily standup",
+    "progress tracker",
+    "new year",
+    "journal",
+    "habit"
   ],
   "homepage": "https://woodbetweenstudio.gumroad.com",
   "bugs": {

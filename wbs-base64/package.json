@@ -1,0 +1,207 @@
+{
+  "name": "wbs-base64",
+  "displayName": "Base64 Encode & Decode: Selection, File & Data URI (Base64 Bench)",
+  "description": "Base64 encoder and decoder: encode or decode the selection or whole file in place, to a new file or the clipboard. URL-safe Base64, hex dump for binary results, Base64 inspector. Local only. All core features are free.",
+  "version": "1.0.0",
+  "publisher": "woodbetweenstudio",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Formatters"
+  ],
+  "keywords": [
+    "base64",
+    "base64 encode",
+    "base64 decode",
+    "base64 encoder",
+    "base64 decoder",
+    "encode base64",
+    "decode base64",
+    "base64 converter",
+    "base64url",
+    "url safe base64",
+    "base64 to text",
+    "text to base64",
+    "base64 string",
+    "atob",
+    "btoa",
+    "data uri",
+    "data url",
+    "image to base64",
+    "file to base64",
+    "base64 to file",
+    "base64 to image",
+    "base64 inspector",
+    "hex dump",
+    "encode",
+    "decode",
+    "encoding",
+    "base64 online alternative",
+    "jwt base64",
+    "basic auth",
+    "base64 batch"
+  ],
+  "homepage": "https://woodbetweenstudio.gumroad.com",
+  "bugs": {
+    "url": "mailto:woodbetweenstudio+plugins@mail.grokbot.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/woodbetweenstudio/wbs-vscode-extensions.git"
+  },
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onCommand:base64Bench.encode",
+    "onCommand:base64Bench.decode",
+    "onCommand:base64Bench.encodeUrlSafe",
+    "onCommand:base64Bench.encodeToNewFile",
+    "onCommand:base64Bench.decodeToNewFile",
+    "onCommand:base64Bench.encodeCopy",
+    "onCommand:base64Bench.decodeCopy",
+    "onCommand:base64Bench.inspect",
+    "onCommand:base64Bench.encodeFile",
+    "onCommand:base64Bench.fileToDataUri",
+    "onCommand:base64Bench.decodeToFile",
+    "onCommand:base64Bench.batchFolder"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "base64Bench.encode",
+        "title": "Encode Selection to Base64 (or Whole File)",
+        "category": "Base64 Bench"
+      },
+      {
+        "command": "base64Bench.decode",
+        "title": "Decode Base64 Selection (or Whole File)",
+        "category": "Base64 Bench"
+      },
+      {
+        "command": "base64Bench.encodeUrlSafe",
+        "title": "Encode Selection to URL-safe Base64",
+        "category": "Base64 Bench"
+      },
+      {
+        "command": "base64Bench.encodeToNewFile",
+        "title": "Encode Selection to Base64 in New File",
+        "category": "Base64 Bench"
+      },
+      {
+        "command": "base64Bench.decodeToNewFile",
+        "title": "Decode Base64 Selection to New File",
+        "category": "Base64 Bench"
+      },
+      {
+        "command": "base64Bench.encodeCopy",
+        "title": "Encode Selection to Base64 and Copy",
+        "category": "Base64 Bench"
+      },
+      {
+        "command": "base64Bench.decodeCopy",
+        "title": "Decode Base64 Selection and Copy",
+        "category": "Base64 Bench"
+      },
+      {
+        "command": "base64Bench.inspect",
+        "title": "Inspect Base64 String (Length, Alphabet, Content Type)",
+        "category": "Base64 Bench"
+      },
+      {
+        "command": "base64Bench.encodeFile",
+        "title": "Encode File to Base64 (Pro)",
+        "category": "Base64 Bench"
+      },
+      {
+        "command": "base64Bench.fileToDataUri",
+        "title": "Convert File to Base64 Data URI (Pro)",
+        "category": "Base64 Bench"
+      },
+      {
+        "command": "base64Bench.decodeToFile",
+        "title": "Decode Base64 to File (Pro)",
+        "category": "Base64 Bench"
+      },
+      {
+        "command": "base64Bench.batchFolder",
+        "title": "Batch Encode Folder to Base64 Manifest (Pro)",
+        "category": "Base64 Bench"
+      },
+      {
+        "command": "base64Bench.getPro",
+        "title": "Get Pro / See What Pro Adds…",
+        "category": "Base64 Bench"
+      },
+      {
+        "command": "base64Bench.enterLicenseKey",
+        "title": "Enter Pro License Key…",
+        "category": "Base64 Bench"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "base64Bench.encode",
+          "group": "base64Bench@1",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "base64Bench.decode",
+          "group": "base64Bench@2",
+          "when": "editorHasSelection"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Base64 Bench",
+      "properties": {
+        "base64Bench.urlSafe": {
+          "type": "boolean",
+          "default": false,
+          "description": "Encode with the URL-safe alphabet (- and _ instead of + and /). Decoding accepts both alphabets automatically."
+        },
+        "base64Bench.padding": {
+          "type": "boolean",
+          "default": true,
+          "description": "Keep the trailing = padding when encoding. Decoding accepts input with or without padding."
+        },
+        "base64Bench.wrapColumns": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 1000,
+          "description": "Wrap encoded output at this many characters (0 = one line). RFC 2045 MIME uses 76."
+        },
+        "base64Bench.proLicense": {
+          "type": "string",
+          "default": "",
+          "description": "Base64 Bench Pro license key from your Gumroad receipt. Checked locally; nothing is sent anywhere."
+        },
+        "base64Bench.showProStatusBarItem": {
+          "type": "boolean",
+          "default": true,
+          "description": "Allow the small Base64 Bench Pro status bar entry after several uses (never shown once Pro is unlocked or dismissed)."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p tsconfig.build.json",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc -p tsconfig.json && node --test 'out/test/*.test.js'",
+    "package": "npm run compile && vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/vscode": "1.85.0",
+    "typescript": "5.9.3"
+  },
+  "galleryBanner": {
+    "color": "#1F3D32",
+    "theme": "dark"
+  }
+}

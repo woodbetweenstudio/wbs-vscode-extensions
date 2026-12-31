@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 — 2026-12-31
+
+- Listing update only, no functional changes: added search keywords (pomodoro clock, countdown timer, productivity timer, coding timer, deep work timer, time tracker and more) and the Visualization category.
+
 ## 1.0.0 — 2026-12-25
 
 - Initial release: status bar Pomodoro / deep-work timer with 25/5, 50/10, 90/20 and custom presets, one-click pause/resume/stop.

@@ -1,6 +1,6 @@
 {
   "displayName": "2027 Dev Goals, Streaks & Daily Ship Log (Ship Log 2027)",
-  "description": "Set 2027 goals and resolutions, keep a daily shipping streak, log today's wins, and import today's git commits. 2027 dashboard with heatmap. 100% local, no telemetry. All core features are free.",
+  "description": "2027 goal tracker and developer journal: set goals and resolutions, keep a daily shipping streak, log what you shipped, import git commits. Heatmap dashboard. Local, no telemetry. Core features free.",
   "category": "Ship Log",
   "viewContainer.title": "Ship Log 2027",
   "view.goals": "2027 Goals & Resolutions",

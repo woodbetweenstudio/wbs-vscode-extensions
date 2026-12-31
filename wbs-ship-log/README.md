@@ -3,11 +3,11 @@
 
 Publisher: **Wood Between Studio**
 
-**Make 2027 the year you ship.** Set your 2027 goals and resolutions, log what you shipped each day, keep a daily shipping streak alive, and watch the year fill in on a 52-week heatmap. Pull today's git commits into your log with one click, and export a weekly or full-year recap as Markdown or JSON. Everything is stored locally in VS Code: no accounts, no telemetry, no network calls. Every core feature is free.
+**Make 2027 the year you ship.** Set your 2027 goals and resolutions, log what you shipped each day, keep a daily shipping streak alive, and watch the year fill in on a 52-week heatmap. Use it as a developer journal or daily standup log: pull today's git commits into your log with one click, and export a weekly or full-year recap as Markdown or JSON. Everything is stored locally in VS Code: no accounts, no telemetry, no network calls. Every core feature is free.
 
-![Ship Log 2027 dashboard with streak, heatmap, goals and recent ships](media/screenshot-dashboard.png)
+![Ship Log 2027 dashboard with streak, heatmap, goals and recent ships](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/wbs-ship-log/media/screenshot-dashboard.png)
 
-![Ship Log 2027 sidebar with goals by quarter and the daily ship log](media/screenshot-sidebar.png)
+![Ship Log 2027 sidebar with goals by quarter and the daily ship log](https://raw.githubusercontent.com/woodbetweenstudio/wbs-vscode-extensions/main/wbs-ship-log/media/screenshot-sidebar.png)
 
 ## Quick start
 

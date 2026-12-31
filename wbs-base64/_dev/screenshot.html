@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#1e1e1e;color:#d4d4d4;font-family:'DejaVu Sans',sans-serif;width:1280px;height:720px;overflow:hidden}
+.tabs{display:flex;background:#252526;height:36px;font-size:14px}
+.tab{padding:8px 18px;background:#1e1e1e;border-top:2px solid #d6b25e}
+.tab2{padding:8px 18px;color:#999}
+.panes{display:flex;height:640px}
+.pane{flex:1;padding:14px 10px;font-family:'DejaVu Sans Mono',monospace;font-size:17px;line-height:1.7;border-right:1px solid #333;white-space:pre}
+.ln{color:#5a5a5a;display:inline-block;width:34px;text-align:right;margin-right:18px}
+.sel{background:#264f78}
+.lbl{font-family:'DejaVu Sans',sans-serif;font-size:15px;color:#d6b25e;margin:0 0 8px 52px;display:block}
+.s{color:#ce9178}.k{color:#9cdcfe}.c{color:#6a9955}
+.status{height:24px;background:#1f3d32;font-size:13px;display:flex;align-items:center;padding:0 12px;gap:20px}
+h1{position:absolute;top:44px;right:30px;font-size:22px;color:#f4f0e6;background:rgba(31,61,50,.92);padding:8px 14px;border-radius:6px;border:1px solid #d6b25e}
+</style></head><body>
+<div class="tabs"><div class="tab">config.json</div><div class="tab2">auth-header.txt</div></div>
+<div class="panes">
+<div class="pane"><div class="lbl">1. Select text → “Base64 Bench: Encode Selection to Base64”</div><span class="ln">1</span>{
+<span class="ln">2</span>  <span class="k">"service"</span>: <span class="s">"billing-api"</span>,
+<span class="ln">3</span>  <span class="k">"note"</span>: <span class="s">"<span class="sel">deploy freeze until Jan 4</span>"</span>,
+<span class="ln">4</span>  <span class="k">"retries"</span>: 3
+<span class="ln">5</span>}
+
+<div class="lbl" style="margin-top:26px">Encoded in place</div><span class="ln">1</span>{
+<span class="ln">2</span>  <span class="k">"service"</span>: <span class="s">"billing-api"</span>,
+<span class="ln">3</span>  <span class="k">"note"</span>: <span class="s">"ZGVwbG95IGZyZWV6ZSB1bnRpbCBKYW4gNA=="</span>,
+<span class="ln">4</span>  <span class="k">"retries"</span>: 3
+<span class="ln">5</span>}</div>
+<div class="pane"><div class="lbl">2. Select Base64 → “Base64 Bench: Decode Base64 Selection”</div><span class="ln">1</span><span class="c"># Basic auth header value</span>
+<span class="ln">2</span><span class="sel">eyJ1c2VyIjoiZGVtbyIsInJvbGUiOiJyZWFkZXIifQ==</span>
+<span class="ln">3</span>
+
+<div class="lbl" style="margin-top:26px">Decoded in place (whitespace ignored)</div><span class="ln">1</span><span class="c"># Basic auth header value</span>
+<span class="ln">2</span>{"user":"demo","role":"reader"}
+<span class="ln">3</span>
+
+<div class="lbl" style="margin-top:26px">Inspect Base64 String</div><span class="ln">1</span>Valid Base64: yes
+<span class="ln">2</span>Input characters: 44
+<span class="ln">3</span>Decoded bytes: 31
+<span class="ln">4</span>Alphabet: standard (+ /)
+<span class="ln">5</span>Decoded content: UTF-8 text</div>
+</div>
+<div class="status"><span>main</span><span>UTF-8</span><span>JSON</span><span style="margin-left:auto">Base64 Bench · local only</span></div>
+</body></html>

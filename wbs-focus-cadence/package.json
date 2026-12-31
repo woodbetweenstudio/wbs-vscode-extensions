@@ -2,7 +2,7 @@
   "name": "wbs-focus-cadence",
   "displayName": "%displayName%",
   "description": "%description%",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "woodbetweenstudio",
   "license": "MIT",
   "icon": "media/icon.png",
@@ -10,7 +10,8 @@
     "vscode": "^1.85.0"
   },
   "categories": [
-    "Other"
+    "Other",
+    "Visualization"
   ],
   "keywords": [
     "pomodoro",
@@ -34,7 +35,15 @@
     "status bar timer",
     "focus dashboard",
     "study timer",
-    "work timer"
+    "work timer",
+    "pomodoro clock",
+    "countdown timer",
+    "productivity timer",
+    "coding timer",
+    "deep work timer",
+    "time tracker",
+    "tomato timer",
+    "focus session"
   ],
   "homepage": "https://woodbetweenstudio.gumroad.com",
   "bugs": {
